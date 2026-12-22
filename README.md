@@ -5,9 +5,48 @@
 
 [English Documentation →](./README_EN.md)
 
-<!-- 拍好三屏桌搭照后取消下面注释即可展示
-![StageDeck Desk Setup](./assets/desk_hero.jpg)
--->
+---
+
+## 🖼️ 真实办公桌实拍（三屏堆叠＋底屏中控台）
+
+> 最下面那块副屏下半截直接放机械键盘，上半截露出来专门跑 **StageDeck**——上面两块大屏专心干活，底下小屏一眼看清所有窗口实时画面 + 翻译生词本 + 待办记事夹。*(屏幕私密内容已打码)*
+
+<table>
+  <tr>
+    <td width="44%" align="center">
+      <img src="./assets/desk_hero.jpg" alt="三屏办公桌全景" /><br/>
+      <sub><b>三屏竖排办公桌全景</b>（顶屏＋中屏＋底屏中控台）</sub>
+    </td>
+    <td width="56%" align="center">
+      <img src="./assets/desk_keyboard_deck.jpg" alt="底屏键盘与StageDeck控制台" /><br/>
+      <sub><b>机械键盘直接架在底屏下半部</b>，上半部变身物理级中控台</sub>
+    </td>
+  </tr>
+</table>
+
+### 🎛️ 界面实拍：分区窗口调度台 ＋ 右侧三合一工具台
+
+<p align="center">
+  <img src="./assets/stagedeck_cards.jpg" alt="StageDeck 窗口调度卡片" width="100%" /><br/>
+  <sub>左半区「顶屏窗口」＋ 右半区「中屏窗口」，实时缩略图＋桌面标记＋活跃高亮＋自定义窗口命名</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="./assets/panel_translate.jpg" alt="内置翻译与生词本" /><br/>
+      <sub><b>翻译＋美/英音朗读＋生词本</b></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/panel_todo.jpg" alt="内置待办同步Notion" /><br/>
+      <sub><b>待办清单（可选同步 Notion）</b></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/panel_notes.jpg" alt="内置灵感记事夹" /><br/>
+      <sub><b>灵感记事夹（一键存剪贴板）</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

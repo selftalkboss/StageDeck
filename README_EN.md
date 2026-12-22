@@ -5,9 +5,48 @@
 
 [中文文档 →](./README.md)
 
-<!-- Add your desk photo & GIF to ./assets/ and uncomment:
-![StageDeck Desk Setup](./assets/desk_hero.jpg)
--->
+---
+
+## 🖼️ Real Desk Setup (Stacked 3-Screen Command Center)
+
+> A mechanical keyboard rests directly over the lower half of the bottom monitor, turning the exposed upper strip into a dedicated **StageDeck** control dock for live window switching, instant translation, to-dos, and scratchpad notes. *(Private screen content blurred)*
+
+<table>
+  <tr>
+    <td width="44%" align="center">
+      <img src="./assets/desk_hero.jpg" alt="3-screen stacked desk setup" /><br/>
+      <sub><b>Stacked 3-Display Desk Setup</b></sub>
+    </td>
+    <td width="56%" align="center">
+      <img src="./assets/desk_keyboard_deck.jpg" alt="Mechanical keyboard resting on bottom StageDeck screen" /><br/>
+      <sub><b>Mechanical keyboard on the bottom display</b> with StageDeck running above it</sub>
+    </td>
+  </tr>
+</table>
+
+### 🎛️ Live UI Close-Ups
+
+<p align="center">
+  <img src="./assets/stagedeck_cards.jpg" alt="StageDeck live window cards" width="100%" /><br/>
+  <sub>Split by monitor (Top vs. Middle display) with live thumbnails, macOS Space badges, and custom window labels</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="./assets/panel_translate.jpg" alt="Translator panel" /><br/>
+      <sub><b>Translator + Audio + Vocab</b></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/panel_todo.jpg" alt="To-Do panel" /><br/>
+      <sub><b>To-Do List (Optional Notion Sync)</b></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/panel_notes.jpg" alt="Notes panel" /><br/>
+      <sub><b>Quick Notes & Clipboard Capture</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
