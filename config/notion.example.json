@@ -1,0 +1,7 @@
+{
+  "token": "ntn_YOUR_NOTION_INTEGRATION_TOKEN",
+  "database_id": "YOUR_TODO_AND_NOTES_DATABASE_ID",
+  "database_url": "https://www.notion.so/YOUR_TODO_AND_NOTES_DATABASE_ID",
+  "vocab_database_id": "OPTIONAL_VOCABULARY_DATABASE_ID",
+  "vocab_database_url": "https://www.notion.so/OPTIONAL_VOCABULARY_DATABASE_ID"
+}

@@ -1,0 +1,9 @@
+.DS_Store
+dist/
+release/
+*.app/
+*.zip
+*.tar.gz
+*.dmg
+*.o
+*.dSYM/
